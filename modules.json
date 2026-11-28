@@ -9,6 +9,15 @@
       "version": "1.0.0",
       "url": "https://pomf2.lain.la/f/4839v7cs.zst",
       "description": "sms-bomber"
+    },
+    {
+      "name": "aparat-spam",
+      "path": "aparat",
+      "type": "tar",
+      "version": "0.0.1",
+      "hash": "4aee3b3279adaa69cf8d4e49aaaed823fcfc7947",
+      "url": "https://pomf2.lain.la/f/h66m35uv.zst",
+      "description": "aparat spamer"
     }
   ]
 }
